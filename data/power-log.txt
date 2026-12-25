@@ -1,9 +1,9 @@
-Run 2026-12-25T21:26+05:30
+Run 2026-12-25T22:41+05:30
 IEX DAM YESTERDAY 2026-12-24: avg 6618.04 Rs/MWh, 96 blocks
 IEX DAM TODAY 2026-12-25: avg 5691.04 Rs/MWh, 96 blocks
 IEX DAM TOMORROW 2026-12-26: avg 5779.87 Rs/MWh, 96 blocks
 IEX RTM YESTERDAY 2026-12-24: avg 5370.55 Rs/MWh, 96 blocks
-IEX RTM TODAY 2026-12-25: avg None Rs/MWh, 90 blocks
+IEX RTM TODAY 2026-12-25: avg None Rs/MWh, 94 blocks
 Grid-India report list: FAILED — ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))
   probe https://grid-india.in/ -> ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
   probe https://webapi.grid-india.in/api/v1/last-update-date -> ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
@@ -12,3 +12,4 @@ Grid-India report list: FAILED — ConnectionError(ProtocolError('Connection abo
   older addresses: nothing reachable either
 CEA Peak page -> HTTP 200, 523039 bytes
 CEA Peak page: 166 report files listed
+CEA https://cea.nic.in/api/dashboardReports/download-pdf/en/8658f45d-b76e-464f-98f3-882ec52b348f: FAILED — ChunkedEncodingError(ProtocolError('Connection broken: IncompleteRead(265588 bytes read, 287372 more expected)', IncompleteRead(265588 bytes read, 287372 more expected)))
