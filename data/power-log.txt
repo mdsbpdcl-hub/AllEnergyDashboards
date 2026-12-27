@@ -1,9 +1,9 @@
-Run 2026-12-27T16:33+05:30
+Run 2026-12-27T19:23+05:30
 IEX DAM YESTERDAY 2026-12-26: avg 5779.87 Rs/MWh, 96 blocks
 IEX DAM TODAY 2026-12-27: avg 4508.7 Rs/MWh, 96 blocks
-IEX DAM TOMORROW: FAILED — 502 Server Error: Bad Gateway for url: https://www.iexindia.com/market-data/day-ahead-market/market-snapshot?interval=ONE_FOURTH_HOUR&dp=TOMORROW&showGraph=false&toDate=1&fromDate=1
+IEX DAM TOMORROW 2026-12-28: avg 5336.23 Rs/MWh, 96 blocks
 IEX RTM YESTERDAY 2026-12-26: avg 4857.42 Rs/MWh, 96 blocks
-IEX RTM TODAY 2026-12-27: avg None Rs/MWh, 70 blocks
+IEX RTM TODAY 2026-12-27: avg None Rs/MWh, 82 blocks
 Grid-India report list: FAILED — ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))
   probe https://grid-india.in/ -> ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
   probe https://webapi.grid-india.in/api/v1/last-update-date -> ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
