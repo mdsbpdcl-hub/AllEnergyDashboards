@@ -1,14 +1,14 @@
-Run 2026-12-29T23:22+05:30
-IEX DAM YESTERDAY 2026-12-28: avg 5336.23 Rs/MWh, 96 blocks
-IEX DAM TODAY 2026-12-29: avg 5072.5 Rs/MWh, 96 blocks
-IEX DAM TOMORROW 2026-12-30: avg 4574.38 Rs/MWh, 96 blocks
-IEX RTM YESTERDAY 2026-12-28: avg 3828.4 Rs/MWh, 96 blocks
-IEX RTM TODAY 2026-12-29: avg 3447.97 Rs/MWh, 96 blocks
+Run 2026-12-30T17:14+05:30
+IEX DAM YESTERDAY: FAILED — 403 Client Error: Forbidden for url: https://www.iexindia.com/market-data/day-ahead-market/market-snapshot?interval=ONE_FOURTH_HOUR&dp=YESTERDAY&showGraph=false&toDate=1&fromDate=1
+IEX DAM TODAY: FAILED — 403 Client Error: Forbidden for url: https://www.iexindia.com/market-data/day-ahead-market/market-snapshot?interval=ONE_FOURTH_HOUR&dp=TODAY&showGraph=false&toDate=1&fromDate=1
+IEX DAM TOMORROW: FAILED — 403 Client Error: Forbidden for url: https://www.iexindia.com/market-data/day-ahead-market/market-snapshot?interval=ONE_FOURTH_HOUR&dp=TOMORROW&showGraph=false&toDate=1&fromDate=1
+IEX RTM YESTERDAY: FAILED — 403 Client Error: Forbidden for url: https://www.iexindia.com/market-data/real-time-market/market-snapshot?interval=ONE_FOURTH_HOUR&dp=YESTERDAY&showGraph=false&toDate=1&fromDate=1
+IEX RTM TODAY: FAILED — 403 Client Error: Forbidden for url: https://www.iexindia.com/market-data/real-time-market/market-snapshot?interval=ONE_FOURTH_HOUR&dp=TODAY&showGraph=false&toDate=1&fromDate=1
 Grid-India report list: FAILED — ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))
   probe https://grid-india.in/ -> ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
   probe https://webapi.grid-india.in/api/v1/last-update-date -> ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
   probe https://webcdn.grid-india.in/files/grdw/misc/menu_en.json -> ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
   probe https://report.grid-india.in/ -> ConnectionError: HTTPSConnectionPool(host='report.grid-india.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionEr
   older addresses: nothing reachable either
-CEA Peak page -> HTTP 200, 523039 bytes
+CEA Peak page -> HTTP 200, 527682 bytes
 CEA Peak page: 166 report files listed
