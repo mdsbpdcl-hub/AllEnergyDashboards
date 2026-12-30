@@ -1,4 +1,4 @@
-Run 2026-12-30T17:14+05:30
+Run 2026-12-30T20:09+05:30
 IEX DAM YESTERDAY: FAILED — 403 Client Error: Forbidden for url: https://www.iexindia.com/market-data/day-ahead-market/market-snapshot?interval=ONE_FOURTH_HOUR&dp=YESTERDAY&showGraph=false&toDate=1&fromDate=1
 IEX DAM TODAY: FAILED — 403 Client Error: Forbidden for url: https://www.iexindia.com/market-data/day-ahead-market/market-snapshot?interval=ONE_FOURTH_HOUR&dp=TODAY&showGraph=false&toDate=1&fromDate=1
 IEX DAM TOMORROW: FAILED — 403 Client Error: Forbidden for url: https://www.iexindia.com/market-data/day-ahead-market/market-snapshot?interval=ONE_FOURTH_HOUR&dp=TOMORROW&showGraph=false&toDate=1&fromDate=1
@@ -12,3 +12,4 @@ Grid-India report list: FAILED — ConnectionError(ProtocolError('Connection abo
   older addresses: nothing reachable either
 CEA Peak page -> HTTP 200, 527682 bytes
 CEA Peak page: 166 report files listed
+CEA https://cea.nic.in/api/dashboardReports/download-pdf/en/2be6e6d2-eaa3-4fbb-8b59-c4a9205b20aa: FAILED — ChunkedEncodingError(ProtocolError('Connection broken: IncompleteRead(132293 bytes read, 306276 more expected)', IncompleteRead(132293 bytes read, 306276 more expected)))
