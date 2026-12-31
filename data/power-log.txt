@@ -1,4 +1,4 @@
-Run 2026-12-31T20:21+05:30
+Run 2026-12-31T22:11+05:30
 IEX DAM YESTERDAY: FAILED — 403 Client Error: Forbidden for url: https://www.iexindia.com/market-data/day-ahead-market/market-snapshot?interval=ONE_FOURTH_HOUR&dp=YESTERDAY&showGraph=false&toDate=1&fromDate=1
 IEX DAM TODAY: FAILED — 403 Client Error: Forbidden for url: https://www.iexindia.com/market-data/day-ahead-market/market-snapshot?interval=ONE_FOURTH_HOUR&dp=TODAY&showGraph=false&toDate=1&fromDate=1
 IEX DAM TOMORROW: FAILED — 403 Client Error: Forbidden for url: https://www.iexindia.com/market-data/day-ahead-market/market-snapshot?interval=ONE_FOURTH_HOUR&dp=TOMORROW&showGraph=false&toDate=1&fromDate=1
